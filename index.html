@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Professional Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- ===== HEADER / NAVBAR ===== -->
+  <header>
+    <nav>
+      <div class="logo">MyPortfolio</div>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#awards">Achievements</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button id="darkModeBtn">🌙</button>
+    </nav>
+  </header>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Hello, I'm <span>Wakil Israk Abir</span></h1>
+      <p>Full Stack Developer | Software Engineer | Problem Solver</p>
+      <a href="#about" class="btn">Know More</a>
+      <a href="cv_abir.pdf" download class="btn btn-outline">Download CV</a>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ME ===== -->
+  <section id="about" class="section">
+    <h2>About Me</h2>
+    <div class="about-container">
+      <img src="my-pic.jpg" alt="Profile Picture">
+      <div>
+        <p>
+          I’m a passionate developer skilled in building responsive websites, modern web applications, 
+          and solving real-world problems through technology.
+        </p>
+        <p>
+          Apart from coding, I love competitive programming, mentoring juniors, and contributing to open-source projects.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EDUCATION ===== -->
+  <section id="education" class="section">
+    <h2>Education</h2>
+    <div class="timeline">
+      <div class="timeline-item">
+        <h3>B.Sc in Computer Science</h3>
+        <span>Southeast University (2022 - 2026)</span>
+        <p>Specialized in Web Development, Data Science, and Artificial Intelligence.</p>
+      </div>
+      <div class="timeline-item">
+        <h3>College (Science)</h3>
+        <span>Wisdom Srandard College (2018 - 2020)</span>
+        <p>Graduated with distinction in Physics, Math, and Computer Science.</p>
+      </div>
+    </div>
+  </section>
+
+<!-- ===== PROJECTS ===== -->
+<section id="projects" class="section">
+  <h2>Projects</h2>
+  <div class="grid">
+    <div class="project-card">
+      <img src="home.jpg..webp" alt="Smart Home Automation">
+      <div class="project-overlay">
+        <h3>Smart Home Automation</h3>
+        <p>IoT-based automation system with sensors and mobile app control.</p>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <img src="e-commerce.jpg" alt="E-commerce Website">
+      <div class="project-overlay">
+        <h3>E-commerce Website</h3>
+        <p>Full-stack shopping site using React, Node.js, and MongoDB.</p>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <img src="portfolio.jpg" alt="Portfolio Website">
+      <div class="project-overlay">
+        <h3>Portfolio Website</h3>
+        <p>Responsive personal portfolio with animations and dark mode.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  <!-- ===== SKILLS ===== -->
+  <section id="skills" class="section">
+    <h2>Skills</h2>
+    <div class="skills-container">
+      <div class="skill-bar">
+        <p>HTML & CSS</p>
+        <div class="bar"><div class="progress" style="width:95%"></div></div>
+      </div>
+      <div class="skill-bar">
+        <p>JavaScript</p>
+        <div class="bar"><div class="progress" style="width:85%"></div></div>
+      </div>
+      <div class="skill-bar">
+        <p>React & Node.js</p>
+        <div class="bar"><div class="progress" style="width:80%"></div></div>
+      </div>
+      <div class="skill-bar">
+        <p>Python & C++</p>
+        <div class="bar"><div class="progress" style="width:88%"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ACHIEVEMENTS ===== -->
+  <section id="awards" class="section">
+    <h2>Achievements & Awards</h2>
+    <ul class="awards-list">
+      <li>Runners-up - Southeast Hackathon 2023</li>
+      <li>Best Final Year Project - IoT Smart Home</li>
+      <li>Solved 100+ problems on Codeforces & LeetCode</li>
+    </ul>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact" class="section">
+    <h2>Contact Me</h2>
+    <form id="contactForm">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+    <div class="socials">
+      <a href="https://www.linkedin.com/in/wakil-israk-abir-ba7643177/"> LinkedIn</a>
+      <a href="https://github.com/WakilIsrakAbir"> GitHub</a>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <p> Wakil Israk Abir | All Rights Reserved</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
